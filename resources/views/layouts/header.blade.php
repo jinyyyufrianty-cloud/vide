@@ -1,3 +1,12 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCTURNE BY JINI</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #050304; color: #f8fafc;">
+
 <header style="position: relative; background: #09090b; border-bottom: 2px solid #8b0000; padding: 28px 0; text-align: center; font-family: 'Georgia', serif; box-shadow: 0 4px 20px rgba(139, 0, 0, 0.4); z-index: 10;">
     <h2 style="margin: 0; font-size: 22px; font-weight: bold; letter-spacing: 5px; color: #f3f4f6; text-shadow: 0 0 12px rgba(220, 38, 38, 0.8);">
         NOCTURNE BY JINI
